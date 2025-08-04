@@ -3,269 +3,404 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Bakery Bliss - Enjoy freshly baked breads, pastries, and cakes made with love. Discover the taste of homemade goodness every day."
-    />
     <link rel="stylesheet" href="./css/index.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="icon" href="./Image/favicon.png" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
-    <title>Bakery</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Mealify</title>
   </head>
   <body>
-    <!-- nav -->
+    <!-- Header -->
     <nav>
       <div class="container">
-        <div class="logo">
-          <img src="./Image/bakery-light-1 (1).png" alt="logo" />
-        </div>
+        <div class="logo">Mealify.</div>
         <div class="links">
           <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">OurOffer</a></li>
-            <li><a href="#">Gallery</a></li>
-            <li><a href="#">Blog</a></li>
-            <li><a href="#">Contacet</a></li>
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#chef">Chefs</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
           </ul>
+        </div>
+        <div class="iocns">
+          <i class="fa-solid fa-moon"></i>
         </div>
       </div>
     </nav>
-    <!-- nav -->
-    <!-- Start Header -->
-    <header class="main-header">
-      <div class="container header-content">
-        <p class="header-subtitle">Welcome to</p>
-        <h1 class="header-title">Family Bakery</h1>
-        <p class="header-description">
-          We're the biggest, best equipped and most advanced Bakery in the
-          greater Los Angeles area.
-        </p>
-        <div class="btn-cont">
-          <button class="btn learn-more">Learn More</button>
-          <button class="btn contact-us">Contact Us</button>
+    <header id="home">
+      <div class="container">
+        <div class="content">
+          <h2 class="hero-title">Enjoy Your Healthy Delicious Food</h2>
+          <p class="hero-description">
+            Sed autem laudantium dolores. Voluptatem itaque ea consequatur
+            eveniet. Eum quas beatae cumque eum quaerat.
+          </p>
+          <div class="hero-actions">
+            <button>Book A Table</button>
+            <div class="video-link">
+              <a href="#">
+                <i class="fa-solid fa-play"></i>
+              </a>
+              <span>Watch a Video </span>
+            </div>
+          </div>
+        </div>
+        <div class="image">
+          <img src="./Image/hero-img.png" alt="header" />
         </div>
       </div>
     </header>
-    <!-- End Header -->
-    <!-- About -->
-    <div class="about-section">
+    <!-- Chefs -->
+    <div class="chefs" id="chef">
       <div class="container">
-        <div class="about-image">
-          <img src="./Image/alexandru-stavrica.jpg" alt="beef" />
-        </div>
-        <div class="about-content">
-          <h2 class="about-title">Who we are?</h2>
-          <p class="about-description">
-            We have been operating for over 30 years and are Members of The
-            Federation of Master Builders. We work on projects big and small
-            from small residential extensions to full house. We are so happy
-            with this theme. Everyday it make our lives better.
-          </p>
-          <ul class="about-list">
-            <li class="about-list-item">
-              <i class="fas fa-leaf about-icon"></i> We care about environment.
-            </li>
-            <li class="about-list-item">
-              <i class="fas fa-users about-icon"></i> We are trusted by hundreds
-              of clients.
-            </li>
-            <li class="about-list-item">
-              <i class="fab fa-facebook about-icon"></i> Social media loves us!
-            </li>
-            <li class="about-list-item">
-              <i class="fas fa-list-check about-icon"></i> This list is super
-              easy to create.
-            </li>
-          </ul>
-        </div>
-      </div>
-      <div class="container">
-        <div class="about-content">
-          <h2 class="about-title">Our Location</h2>
-          <p class="about-description">
-            We have been operating for over 30 years and are Members of The
-            Federation of Master Builders. We work on projects big and small
-            from small residential extensions to full house. We are so happy
-            with this theme. Everyday it make our lives better.
-          </p>
-          <p>
-            Story on projects big and small from small residential extensions to
-            full house. We are so happy with this theme. Everyday it make our
-            lives better.
-          </p>
-        </div>
-        <div class="about-image">
-          <img src="./Image/full-2.jpg" alt="beef" />
-        </div>
-      </div>
-    </div>
-    <!-- About -->
-    <!-- Backing -->
-    <div class="backing">
-      <div class="container">
-        <h3>Our Baking</h3>
-        <p>
-          Learn more about them. We have worked truly hard to make them perfect
-          for every use.
-        </p>
+        <h2 class="section-title">CHEFS</h2>
+        <p class="section-subtitle">Our <span>Proffesional</span> Chefs</p>
         <div class="all-box">
           <div class="box">
-            <img src="./Image/box1.jpg" alt="" />
-            <h4>Superior Breads</h4>
-            <p>
-              Proin interdum, ante ut sollicitudin commodo, tellus quam sagittis
-              libero, at semper mauris velit a velit. Phasellus commodo turpis
-              et lacinia posuere.
+            <div class="image">
+              <img src="./Image/chefs-1.jpg" alt="chef" />
+            </div>
+            <h3 class="chef-name">Walter White</h3>
+            <span class="chef-title">Master Chef </span>
+            <p class="chef-desc">
+              Velit aut quia fugit et et. Dolorum ea voluptate vel tempore
+              tenetur ipsa quae aut. Ipsum exercitationem iure minima enim
+              corporis et voluptate.
             </p>
+            <div class="soical">
+              <ul>
+                <li>
+                  <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </li>
+                <li>
+                  <a href="#"><i class="fab fa-instagram"></i></a>
+                </li>
+                <li>
+                  <a href="#"><i class="fab fa-twitter"></i></a>
+                </li>
+                <li>
+                  <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </li>
+              </ul>
+            </div>
           </div>
           <div class="box">
-            <img src="./Image/box2.jpg" alt="" />
-            <h4>Bagels</h4>
-            <p>
-              Proin interdum, ante ut sollicitudin commodo, tellus quam sagittis
-              libero, at semper mauris velit a velit. Phasellus commodo turpis
-              et lacinia posuere.
+            <div class="image">
+              <img src="./Image/chefs-2.jpg" alt="chef" />
+            </div>
+            <h3 class="chef-name">Sarah Jhonson</h3>
+            <span class="chef-title">Patissier </span>
+            <p class="chef-desc">
+              Quo esse repellendus quia id. Est eum et accusantium pariatur
+              fugit nihil minima suscipit corporis. Voluptate sed quas
+              reiciendis animi neque sapiente.
             </p>
+            <div class="soical">
+              <ul>
+                <li>
+                  <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </li>
+                <li>
+                  <a href="#"><i class="fab fa-instagram"></i></a>
+                </li>
+                <li>
+                  <a href="#"><i class="fab fa-twitter"></i></a>
+                </li>
+                <li>
+                  <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </li>
+              </ul>
+            </div>
           </div>
           <div class="box">
-            <img src="./Image/box3.jpg" alt="" />
-            <h4>Cookies</h4>
-            <p>
-              Proin interdum, ante ut sollicitudin commodo, tellus quam sagittis
-              libero, at semper mauris velit a velit. Phasellus commodo turpis
-              et lacinia posuere.
+            <div class="image">
+              <img src="./Image/chefs-3.jpg" alt="chef" />
+            </div>
+            <h3 class="chef-name">William Anderson</h3>
+            <span class="chef-title">Cook </span>
+            <p class="chef-desc">
+              Vero omnis enim consequatur. Voluptas consectetur unde qui
+              molestiae deserunt. Voluptates enim aut architecto porro
+              aspernatur molestiae modi.
             </p>
+            <div class="soical">
+              <ul>
+                <li>
+                  <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </li>
+                <li>
+                  <a href="#"><i class="fab fa-instagram"></i></a>
+                </li>
+                <li>
+                  <a href="#"><i class="fab fa-twitter"></i></a>
+                </li>
+                <li>
+                  <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
     </div>
-    <!-- Backing -->
-    <!-- Information -->
-    <div class="inforamition">
+    <!-- Gallery -->
+    <div class="gallery" id="gallery">
       <div class="container">
-        <div class="contentsshkj">
-          <h2>Contact Information</h2>
-          <p>
-            I am text block. Click edit button to change this text. Lorem ipsum
-            dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus
-            nec ullamcorper mattis, pulvinar dapibus leo.
-          </p>
-          <br />
-          <p>Our contact details:</p>
-
-          <ul>
-            <li>
-              <i class="fas fa-map-marker-alt"></i> Manchester St 123-78B,
-              Random 713, UK
-            </li>
-            <li><i class="fas fa-phone"></i> +46 123 456 789</li>
-            <li><i class="fas fa-headphones"></i> +37 431 456 789</li>
-            <li><i class="fas fa-envelope"></i> hello@sitename.com</li>
-          </ul>
-        </div>
-        <div class="map">
-          <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3457.000000000000!2d31.235711!3d30.044420!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsDAyJzQwLjAiTiAzMcKwMTQnMDguMiJF!5e0!3m2!1sen!2seg!4v1694690294886!5m2!1sen!2seg"
-            style="border: 0"
-            allowfullscreen=""
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-          >
-          </iframe>
+        <h2 class="section-title">GALLERY</h2>
+        <p class="section-subtitle">Check <span>Our Gallery</span> Chefs</p>
+        <div class="all-gallery">
+          <div class="item1 items">
+            <img src="./Image/meal-1.jpg" alt="gallery" />
+            <div class="box-into">
+              <h2 class="box-title">Pizza</h2>
+              <p class="box-description">
+                Hawaiian pizza with ham and pineapple
+              </p>
+            </div>
+          </div>
+          <div class="item2 items">
+            <img src="./Image/meal-2.jpg" alt="gallery" />
+            <div class="box-into">
+              <h2 class="box-title">Levitation pizza</h2>
+              <p class="box-description">
+                Levitation pizza on black background.
+              </p>
+            </div>
+          </div>
+          <div class="item3 items">
+            <img src="./Image/meal-3.jpg" alt="gallery" />
+            <div class="box-into">
+              <h2 class="box-title">Beef steaks</h2>
+              <p class="box-description">
+                Tasty beef steaks flying above cast iron grate with fire flames.
+              </p>
+            </div>
+          </div>
+          <div class="item4 items">
+            <img src="./Image/meal-4.jpg" alt="gallery" />
+            <div class="box-into">
+              <h2 class="box-title">Frittata</h2>
+              <p class="box-description">
+                Frittata or potato pie in a ceramic plate
+              </p>
+            </div>
+          </div>
+          <div class="item5 items">
+            <img src="./Image/meal-5.jpg" alt="gallery" />
+            <div class="box-into">
+              <h2 class="box-title">Burger</h2>
+              <p class="box-description">
+                grass fed bison hamburger with chips & beer
+              </p>
+            </div>
+          </div>
+          <div class="item6 items">
+            <img src="./Image/meal-6.jpg" alt="gallery" />
+            <div class="box-into">
+              <h2 class="box-title">Crispy Fried Chicken</h2>
+              <p class="box-description">
+                Golden brown chicken legs with a crunchy coating and juicy meat
+              </p>
+            </div>
+          </div>
+          <div class="item7 items">
+            <img src="./Image/meal-7.jpg" alt="gallery" />
+            <div class="box-into">
+              <h2 class="box-title">Lyulya kebab</h2>
+              <p class="box-description">
+                Tender and juicy skewers of ground lamb or beef, flavored with
+                aromatic spices and herbs
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </div>
-    <!-- Information -->
-    <!-- Main Fotter -->
-    <div class="main-fotter">
+    <!-- contact -->
+    <div class="contact" id="contact">
       <div class="container">
-        <div class="box">
-          <h4>About us</h4>
-          <p>
-            I am text block. Click edit button to change this text. Lorem ipsum
-            dolor sit amet, consectetur. I am text block. Click edit button to
-            change this text. Lorem ipsum dolor sit amet, consectetur.
-            <br />
-            We are the champions! We are the most amazing theme of all time,
-            yeah.
-          </p>
+        <h2 class="section-title">CONTACT</h2>
+        <p class="section-subtitle">Need Help ? <span>Contact Us</span></p>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3454.350789448183!2d31.22400337520443!3d30.02424361925795!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14583fa7bfb20725%3A0xb6c3e0e4a0a4be57!2sCairo%20Tower!5e0!3m2!1sen!2seg!4v1693311119874!5m2!1sen!2seg"
+          width="100%"
+          height="450"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+        <div class="up-contact">
+          <div class="contact-item">
+            <div class="icons">
+              <i class="fas fa-location-dot icon-address"></i>
+            </div>
+            <div class="content">
+              <h3 class="contact-title">Our Address</h3>
+              <p class="contact-info">A108 Adam Street, New York, NY 535022</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icons">
+              <i class="fas fa-envelope icon-email"></i>
+            </div>
+            <div class="content">
+              <h3 class="contact-title">Email Us</h3>
+              <p class="contact-info">contact@example.com</p>
+            </div>
+          </div>
         </div>
-        <div class="box">
-          <h4>Why we are special?</h4>
-          <ul>
-            <li><i class="fas fa-arrow-right"></i> Our magical recipe.</li>
-            <li>
-              <i class="fas fa-arrow-right"></i> We care about environment.
-            </li>
-            <li>
-              <i class="fas fa-arrow-right"></i> We are trusted by hundreds of
-              clients.
-            </li>
-            <li><i class="fas fa-arrow-right"></i> Social media loves us!</li>
-            <li>
-              <i class="fas fa-arrow-right"></i> This list is super easy to
-              create.
-            </li>
-          </ul>
+
+        <div class="up-contact">
+          <div class="contact-item">
+            <div class="icons">
+              <i class="fas fa-phone icon-call"></i>
+            </div>
+            <div class="content">
+              <h3 class="contact-title">Call Us</h3>
+              <p class="contact-info">+1 5589 55488 55</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icons">
+              <i class="fas fa-clock icon-time"></i>
+            </div>
+            <div class="content">
+              <h3 class="contact-title">Opening Hours</h3>
+              <p class="contact-info">Mon-Sat: 11AM - 23PM; Sunday: Closed</p>
+            </div>
+          </div>
         </div>
-        <div class="box">
-          <h4>Opening Hours</h4>
-          <ul>
-            <li><i class="fas fa-arrow-right"></i>arrow Monday 10AM - 9PM</li>
-            <li><i class="fas fa-arrow-right"></i> arrow Tuesday 10AM - 9PM</li>
-            <li>
-              <i class="fas fa-arrow-right"></i> arrow Wednesday 10AM - 9PM
-            </li>
-            <li>
-              <i class="fas fa-arrow-right"></i> arrow Thursday 10AM - 10PM
-            </li>
-            <li>
-              <i class="fas fa-arrow-right"></i>arrow Friday 10AM - 10PM create.
-            </li>
-            <li>
-              <i class="fas fa-arrow-right"></i>arrow Weekends 10AM - 11PM
-            </li>
-          </ul>
-        </div>
-        <div class="box">
-          <h4>
-            Contact Details
-            <ul>
-              <li>
-                <i class="fas fa-map-marker-alt"></i> Manchester Road 123-78B,
-                Silictown 7854MD, Great Country
-              </li>
-              <li><i class="fas fa-phone-alt"></i> +46 123 456 789</li>
-              <li><i class="fas fa-envelope"></i> hello@sitename.com</li>
-              <li><i class="fas fa-globe"></i> http://www.sitename.com</li>
-            </ul>
-          </h4>
-        </div>
+
+        <form class="contact-form">
+          <div class="two-input">
+            <input type="text" name="user_name" placeholder="Your Name" />
+            <input type="email" name="user_email" placeholder="Your Email" />
+          </div>
+          <input type="text" name="subject" placeholder="Subject" />
+          <textarea name="message" placeholder="Message"></textarea>
+          <div class="wrapper">
+            <button type="submit">Send Message</button>
+          </div>
+        </form>
       </div>
     </div>
-    <!-- Main Fotter -->
-    <!-- Fotter -->
-    <div class="fotter">
-      <div class="container">
-        <div class="image">
-          <img src="./Image/bakery-light-1 (1).png" alt="" />
+    <!-- Footer -->
+    <div class="footer">
+      <div class="container footer-container">
+        <div class="box-foot social-box">
+          <div class="logo-box">
+            <img src="./Image/favicon.png" alt="favicon" class="logo-img" />
+            <h2 class="logo-text">Mealify <span>.</span></h2>
+          </div>
+          <p class="footer-desc">
+            Mealify is a restaurant landing page that offers a delicious dining
+            experience to its customers.
+          </p>
+          <h3 class="footer-title">Social Media</h3>
+          <ul class="social-links">
+            <li>
+              <a
+                href="https://facebook.com"
+                target="_blank"
+                class="social-link"
+              >
+                <i class="fab fa-facebook-f"></i>
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://instagram.com"
+                target="_blank"
+                class="social-link"
+              >
+                <i class="fab fa-instagram"></i>
+              </a>
+            </li>
+            <li>
+              <a href="https://twitter.com" target="_blank" class="social-link">
+                <i class="fab fa-twitter"></i>
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                class="social-link"
+              >
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+            </li>
+          </ul>
         </div>
-        <p>Copyright 2017. All rights reserved.</p>
 
-        <div class="social-icons">
-          <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
-          <a href="#" target="_blank"><i class="fab fa-google"></i></a>
-          <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-          <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+        <div class="box-foot subscribe-box">
+          <h3 class="footer-title2">Subscribe our Newsletter</h3>
+          <p class="footer-desc">
+            Don't miss out on our latest menu updates and exclusive offers -
+            join our newsletter today and stay up-to-date with all things
+            Mealify!
+          </p>
+          <div class="subscribe-form">
+            <input
+              type="text"
+              name="email"
+              placeholder="Enter Your Email Address"
+              class="subscribe-input"
+            />
+            <button type="submit" class="subscribe-button">
+              <i class="fas fa-envelope"></i> Subscribe
+            </button>
+          </div>
+
+          <h3 class="footer-title3">Quick Links</h3>
+          <ul class="quick-links">
+            <li>
+              <a href="#"> <i class="fa-solid fa-chevron-right"></i> Menu</a>
+            </li>
+            <li>
+              <a href="#">
+                <i class="fa-solid fa-chevron-right"></i> About Us</a
+              >
+            </li>
+            <li>
+              <a href="#">
+                <i class="fa-solid fa-chevron-right"></i> Testimonial</a
+              >
+            </li>
+            <li>
+              <a href="#"> <i class="fa-solid fa-chevron-right"></i> Promo</a>
+            </li>
+            <li>
+              <a href="#"> <i class="fa-solid fa-chevron-right"></i> Contact</a>
+            </li>
+            <li>
+              <a href="#">
+                <i class="fa-solid fa-chevron-right"></i> Our Partners</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div class="box-foot contact-box">
+          <h3 class="footer-title3">Get in Touch</h3>
+          <ul class="contact-info">
+            <li>
+              <i class="fa-solid fa-location-dot"></i> A108 Adam Street, New
+              York, NY 535022
+            </li>
+            <li><i class="fa-solid fa-envelope"></i> contact@example.com</li>
+            <li><i class="fa-solid fa-phone"></i> +1 5589 55488 55</li>
+          </ul>
         </div>
       </div>
     </div>
